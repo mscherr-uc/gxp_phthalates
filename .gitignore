@@ -1,0 +1,18 @@
+# Data and results stay on the HPC, not in git
+*.rds
+*.RData
+*.txt.gz
+*.tsv.gz
+*.bed.gz
+*.vcf.gz
+*.parquet
+*.bam
+*.bai
+# Figure outputs
+*.svg
+*.png
+*.pdf
+# R / OS
+.Rhistory
+.Rproj.user/
+.DS_Store
